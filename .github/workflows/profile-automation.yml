@@ -29,15 +29,6 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Generate Contribution Snake (Light & Dark)
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          github_token: ${{ secrets.METRICS_TOKEN || github.token }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#0e75b6
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#33E6FA
-
       - name: Generate Contribution Pulse SVG (Public + Private Totals)
         env:
           GITHUB_USERNAME: ${{ github.repository_owner }}
@@ -47,6 +38,15 @@ jobs:
       - name: Use Contribution Pulse as github-metrics.svg fallback when METRICS_TOKEN is unset
         if: ${{ env.HAS_METRICS_TOKEN != 'true' }}
         run: cp dist/contrib-pulse.svg dist/github-metrics.svg
+
+      - name: Generate Contribution Snake (Light & Dark)
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.METRICS_TOKEN || github.token }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#0e75b6
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#33E6FA
 
       - name: Publish base SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
