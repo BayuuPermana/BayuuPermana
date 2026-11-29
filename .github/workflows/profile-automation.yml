@@ -18,6 +18,8 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    env:
+      HAS_METRICS_TOKEN: ${{ secrets.METRICS_TOKEN != '' }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -43,7 +45,7 @@ jobs:
         run: node .github/scripts/generate-contrib-card.mjs
 
       - name: Use Contribution Pulse as github-metrics.svg fallback when METRICS_TOKEN is unset
-        if: ${{ secrets.METRICS_TOKEN == '' }}
+        if: ${{ env.HAS_METRICS_TOKEN != 'true' }}
         run: cp dist/contrib-pulse.svg dist/github-metrics.svg
 
       - name: Publish base SVGs to output branch
@@ -56,7 +58,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate Detailed Metrics SVG (when METRICS_TOKEN is configured)
-        if: ${{ secrets.METRICS_TOKEN != '' }}
+        if: ${{ env.HAS_METRICS_TOKEN == 'true' }}
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
