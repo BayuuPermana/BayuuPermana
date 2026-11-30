@@ -155,7 +155,8 @@ function renderSvg({ username, total, stats }) {
           ? "#79ff97"
           : "#33E6FA";
       const opacity = b.count === 0 ? "0.8" : "0.95";
-      return `<rect x="${x}" y="${y}" width="${barW}" height="${h}" rx="2" fill="${fill}" opacity="${opacity}"><title>${b.date}: ${b.count} contributions</title></rect>`;
+      const label = b.count === 1 ? "contribution" : "contributions";
+      return `<rect x="${x}" y="${y}" width="${barW}" height="${h}" rx="2" fill="${fill}" opacity="${opacity}"><title>${b.date}: ${b.count} ${label}</title></rect>`;
     })
     .join("\n    ");
 

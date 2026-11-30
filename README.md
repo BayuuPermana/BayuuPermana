@@ -1,29 +1,19 @@
 <div align="center">
 
   <!-- Animated Wave Header -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:0e3b5c,100:1f6feb&height=190&section=header&text=Bayu%20Permana&fontSize=46&fontColor=33E6FA&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Data%20%26%20AI%20Builder&descAlignY=60&descSize=16&descColor=79ff97" alt="Bayu Permana Header" width="100%" />
+  <img src="https://raw.githubusercontent.com/BayuuPermana/BayuuPermana/output/hero-header.svg" alt="Bayu Permana — Full Stack Developer | Data & AI Builder" width="100%" />
 
   <!-- Typing SVG for Roles -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2000&pause=900&color=33E6FA&center=true&vCenter=true&width=520&lines=Full+Stack+Developer;Data+%26+AI+Enthusiast;TypeScript+%26+Python+Builder;Automating+Workflows+%26+Shipping+Fast" alt="Typing SVG" />
-  </a>
+  <img src="https://raw.githubusercontent.com/BayuuPermana/BayuuPermana/output/typing-tagline.svg" alt="Full Stack Developer | Data & AI Enthusiast | TypeScript & Python Builder | Automating Workflows & Shipping Fast" />
 
   <p><em>Building full-stack web apps, data workflows, and practical automation tools.</em></p>
 
-  <!-- Social Links -->
+  <!-- Social Links (no whitespace inside <a> tags to prevent underline artifacts) -->
   <p>
-    <a href="mailto:Exp.Bayupermana@gmail.com" target="_blank">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-    </a>
-    <a href="https://instagram.com/bayu_permanayogaa/" target="_blank">
-      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-    </a>
-    <a href="https://x.com/4beyu" target="_blank">
-      <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-    </a>
-    <a href="https://www.linkedin.com/in/bayu-permana-yoga" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
+    <a href="mailto:Exp.Bayupermana@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+    <a href="https://instagram.com/bayu_permanayogaa/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+    <a href="https://x.com/4beyu" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+    <a href="https://www.linkedin.com/in/bayu-permana-yoga" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   </p>
 
 </div>
@@ -120,18 +110,12 @@ I am a **Full Stack Developer** and **Data Analyst** focused on turning ideas an
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/BayuuPermana/BayuuPermana/output/github-metrics.svg" alt="GitHub Activity and Contribution Pulse" />
-  <br /><br />
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=BayuuPermana&show_icons=true&include_all_commits=true&theme=dark&icon_color=79ff97&bg_color=0d1117&border_color=2f2f2f&hide_border=true" alt="BayuuPermana's GitHub Stats" />
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BayuuPermana&layout=compact&theme=dark&bg_color=0d1117&border_color=2f2f2f&hide_border=true" alt="BayuuPermana's Top Languages" />
-  </a>
 </div>
 
 <br />
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=BayuuPermana&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:0e3b5c,100:1f6feb&height=100&section=footer" alt="Footer Wave" width="100%" />
+  <br /><br />
+  <img src="https://raw.githubusercontent.com/BayuuPermana/BayuuPermana/output/hero-footer.svg" alt="Footer Wave" width="100%" />
 </div>

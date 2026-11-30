@@ -10,7 +10,7 @@ on:
       - main
     paths:
       - ".github/workflows/profile-automation.yml"
-      - ".github/scripts/generate-contrib-card.mjs"
+      - ".github/scripts/**"
 
 permissions:
   contents: write
@@ -34,6 +34,11 @@ jobs:
           GITHUB_USERNAME: ${{ github.repository_owner }}
           OUTPUT_PATH: dist/contrib-pulse.svg
         run: node .github/scripts/generate-contrib-card.mjs
+
+      - name: Generate Hero, Typing, and Footer SVGs
+        env:
+          OUTPUT_DIR: dist
+        run: node .github/scripts/generate-hero-svgs.mjs
 
       - name: Use Contribution Pulse as github-metrics.svg fallback when METRICS_TOKEN is unset
         if: ${{ env.HAS_METRICS_TOKEN != 'true' }}
