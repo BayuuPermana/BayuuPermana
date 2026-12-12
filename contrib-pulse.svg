@@ -1,0 +1,79 @@
+<svg width="820" height="220" viewBox="0 0 820 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BayuuPermana Contribution Pulse">
+  <defs>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#33E6FA" />
+      <stop offset="100%" stop-color="#79ff97" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="819" height="219" rx="12" fill="#0d1117" stroke="#2f2f2f" />
+  <rect x="24" y="24" width="4" height="20" rx="2" fill="url(#accentGrad)" />
+
+  <text x="38" y="40" fill="#f0f6fc" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="16" font-weight="700">
+    Contribution Pulse (Public + Private)
+  </text>
+  <text x="794" y="40" text-anchor="end" fill="#8b949e" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12">
+    @BayuuPermana · Last 365 Days
+  </text>
+
+  <line x1="24" y1="54" x2="796" y2="54" stroke="#21262d" stroke-width="1" />
+
+  <!-- Stat 1: Total Contributions -->
+  <text x="28" y="86" fill="#8b949e" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" font-weight="600">TOTAL CONTRIBUTIONS</text>
+  <text x="28" y="120" fill="#33E6FA" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="30" font-weight="800">2,843</text>
+  <text x="28" y="140" fill="#8b949e" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12">228 active days</text>
+
+  <!-- Stat 2: Current Streak -->
+  <text x="200" y="86" fill="#8b949e" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" font-weight="600">CURRENT STREAK</text>
+  <text x="200" y="120" fill="#79ff97" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="30" font-weight="800">19d</text>
+  <text x="200" y="140" fill="#8b949e" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="11">Nov 24 - Dec 12</text>
+
+  <!-- Stat 3: Longest Streak -->
+  <text x="335" y="86" fill="#8b949e" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" font-weight="600">LONGEST STREAK</text>
+  <text x="335" y="120" fill="#f0f6fc" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="30" font-weight="800">32d</text>
+  <text x="335" y="140" fill="#8b949e" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="11">Feb 28 - Mar 31</text>
+
+  <!-- Peak Day pill -->
+  <rect x="28" y="160" width="420" height="36" rx="8" fill="#161b22" stroke="#21262d" />
+  <circle cx="46" cy="178" r="4" fill="#79ff97" />
+  <text x="58" y="182" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12">
+    Peak Day: <tspan fill="#f0f6fc" font-weight="700">89 contributions</tspan> on Jul 21
+  </text>
+
+  <!-- Last 30 Days Momentum -->
+  <text x="480" y="68" fill="#8b949e" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="11" font-weight="600">LAST 30 DAYS MOMENTUM</text>
+  <g>
+    <rect x="480" y="168" width="8" height="4" rx="2" fill="#1b222c" opacity="0.8"><title>2026-11-13: 0 contributions</title></rect>
+    <rect x="490" y="164" width="8" height="8" rx="2" fill="#33E6FA" opacity="0.95"><title>2026-11-14: 2 contributions</title></rect>
+    <rect x="500" y="159" width="8" height="13" rx="2" fill="#33E6FA" opacity="0.95"><title>2026-11-15: 5 contributions</title></rect>
+    <rect x="510" y="93" width="8" height="79" rx="2" fill="#79ff97" opacity="0.95"><title>2026-11-16: 30 contributions</title></rect>
+    <rect x="520" y="95" width="8" height="77" rx="2" fill="#79ff97" opacity="0.95"><title>2026-11-17: 29 contributions</title></rect>
+    <rect x="530" y="168" width="8" height="4" rx="2" fill="#1b222c" opacity="0.8"><title>2026-11-18: 0 contributions</title></rect>
+    <rect x="540" y="168" width="8" height="4" rx="2" fill="#1b222c" opacity="0.8"><title>2026-11-19: 0 contributions</title></rect>
+    <rect x="550" y="161" width="8" height="11" rx="2" fill="#33E6FA" opacity="0.95"><title>2026-11-20: 4 contributions</title></rect>
+    <rect x="560" y="168" width="8" height="4" rx="2" fill="#1b222c" opacity="0.8"><title>2026-11-21: 0 contributions</title></rect>
+    <rect x="570" y="168" width="8" height="4" rx="2" fill="#1b222c" opacity="0.8"><title>2026-11-22: 0 contributions</title></rect>
+    <rect x="580" y="168" width="8" height="4" rx="2" fill="#1b222c" opacity="0.8"><title>2026-11-23: 0 contributions</title></rect>
+    <rect x="590" y="164" width="8" height="8" rx="2" fill="#33E6FA" opacity="0.95"><title>2026-11-24: 3 contributions</title></rect>
+    <rect x="600" y="100" width="8" height="72" rx="2" fill="#79ff97" opacity="0.95"><title>2026-11-25: 27 contributions</title></rect>
+    <rect x="610" y="159" width="8" height="13" rx="2" fill="#33E6FA" opacity="0.95"><title>2026-11-26: 5 contributions</title></rect>
+    <rect x="620" y="161" width="8" height="11" rx="2" fill="#33E6FA" opacity="0.95"><title>2026-11-27: 4 contributions</title></rect>
+    <rect x="630" y="151" width="8" height="21" rx="2" fill="#33E6FA" opacity="0.95"><title>2026-11-28: 8 contributions</title></rect>
+    <rect x="640" y="135" width="8" height="37" rx="2" fill="#33E6FA" opacity="0.95"><title>2026-11-29: 14 contributions</title></rect>
+    <rect x="650" y="74" width="8" height="98" rx="2" fill="#79ff97" opacity="0.95"><title>2026-11-30: 37 contributions</title></rect>
+    <rect x="660" y="161" width="8" height="11" rx="2" fill="#33E6FA" opacity="0.95"><title>2026-12-01: 4 contributions</title></rect>
+    <rect x="670" y="164" width="8" height="8" rx="2" fill="#33E6FA" opacity="0.95"><title>2026-12-02: 1 contribution</title></rect>
+    <rect x="680" y="164" width="8" height="8" rx="2" fill="#33E6FA" opacity="0.95"><title>2026-12-03: 2 contributions</title></rect>
+    <rect x="690" y="119" width="8" height="53" rx="2" fill="#33E6FA" opacity="0.95"><title>2026-12-04: 20 contributions</title></rect>
+    <rect x="700" y="119" width="8" height="53" rx="2" fill="#33E6FA" opacity="0.95"><title>2026-12-05: 20 contributions</title></rect>
+    <rect x="710" y="161" width="8" height="11" rx="2" fill="#33E6FA" opacity="0.95"><title>2026-12-06: 4 contributions</title></rect>
+    <rect x="720" y="151" width="8" height="21" rx="2" fill="#33E6FA" opacity="0.95"><title>2026-12-07: 8 contributions</title></rect>
+    <rect x="730" y="130" width="8" height="42" rx="2" fill="#33E6FA" opacity="0.95"><title>2026-12-08: 16 contributions</title></rect>
+    <rect x="740" y="164" width="8" height="8" rx="2" fill="#33E6FA" opacity="0.95"><title>2026-12-09: 2 contributions</title></rect>
+    <rect x="750" y="159" width="8" height="13" rx="2" fill="#33E6FA" opacity="0.95"><title>2026-12-10: 5 contributions</title></rect>
+    <rect x="760" y="161" width="8" height="11" rx="2" fill="#33E6FA" opacity="0.95"><title>2026-12-11: 4 contributions</title></rect>
+    <rect x="770" y="77" width="8" height="95" rx="2" fill="#79ff97" opacity="0.95"><title>2026-12-12: 36 contributions</title></rect>
+  </g>
+  <text x="480" y="192" fill="#8b949e" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="11">30d ago</text>
+  <text x="784" y="192" text-anchor="end" fill="#8b949e" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="11">Today</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg width="854" height="100" viewBox="0 0 854 100" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer Wave">
+  <defs>
+    <linearGradient id="footerWaveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="55%" stop-color="#0e3b5c" />
+      <stop offset="100%" stop-color="#1f6feb" />
+    </linearGradient>
+  </defs>
+
+  <g>
+    <path fill="url(#footerWaveGrad)" opacity="0.45" d="M0 100 L0 45 Q213.5 10 427 38 T854 25 L854 100 Z">
+      <animate
+        attributeName="d"
+        dur="20s"
+        repeatCount="indefinite"
+        calcMode="spline"
+        keyTimes="0;0.333;0.667;1"
+        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+        values="M0 100 L0 45 Q213.5 10 427 38 T854 25 L854 100 Z;M0 100 L0 30 Q213.5 20 427 40 T854 48 L854 100 Z;M0 100 L0 20 Q213.5 45 427 22 T854 45 L854 100 Z;M0 100 L0 45 Q213.5 10 427 38 T854 25 L854 100 Z"
+      />
+    </path>
+    <path fill="url(#footerWaveGrad)" opacity="0.45" d="M0 100 L0 35 Q213.5 5 427 30 T854 20 L854 100 Z">
+      <animate
+        attributeName="d"
+        dur="20s"
+        repeatCount="indefinite"
+        begin="-10s"
+        calcMode="spline"
+        keyTimes="0;0.333;0.667;1"
+        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+        values="M0 100 L0 35 Q213.5 5 427 30 T854 20 L854 100 Z;M0 100 L0 25 Q213.5 50 427 45 T854 32 L854 100 Z;M0 100 L0 30 Q213.5 45 427 25 T854 18 L854 100 Z;M0 100 L0 35 Q213.5 5 427 30 T854 20 L854 100 Z"
+      />
+    </path>
+  </g>
+</svg>
